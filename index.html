@@ -805,13 +805,13 @@ nav[aria-label="Main navigation"] .tns-nav-support>.tns-submenu a{white-space:no
 @media(max-width:1100px){.tns-network-bar .tns-network-inner{justify-content:flex-start}}
 </style>
 <style id="tns-weather-watch-animation">
-.tns-network-bar .tns-network-inner>a.tns-weather-watch{color:#ffe078!important;background:rgba(190,35,15,.19)!important;animation:tnsWeatherGlow 2s ease-in-out infinite}
-.tns-weather-watch-labels{display:inline-grid;vertical-align:middle;text-align:center;white-space:nowrap}
-.tns-weather-watch-labels>span{grid-area:1/1;animation:tnsWeatherLabel 6s linear infinite}
-.tns-weather-watch-labels>span+span{animation-delay:-3s}
+.tns-network-bar .tns-network-inner>a.tns-weather-watch{position:relative;z-index:2;isolation:isolate;opacity:1!important;color:#fff200!important;background:#e00000;border:1px solid #ffdd00!important;border-radius:3px;animation:tnsWeatherGlow 1.8s ease-in-out infinite}
+.tns-network-bar .tns-network-inner>a.tns-weather-watch .tns-weather-watch-labels{display:inline-grid!important;vertical-align:middle;text-align:center;white-space:nowrap;opacity:1!important;padding:0!important;border:0!important;color:inherit!important;cursor:pointer}
+.tns-network-bar .tns-network-inner>a.tns-weather-watch .tns-weather-watch-labels>span{grid-area:1/1;display:block!important;padding:0!important;border:0!important;color:#fff200!important;font-weight:900!important;cursor:pointer;animation:tnsWeatherLabel 6s linear infinite}
+.tns-network-bar .tns-network-inner>a.tns-weather-watch .tns-weather-watch-labels>span+span{animation-delay:-3s}
 @keyframes tnsWeatherLabel{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
-@keyframes tnsWeatherGlow{0%,100%{text-shadow:0 0 3px #ffb52d;box-shadow:inset 0 -2px 0 #d84b20}50%{text-shadow:0 0 7px #ffbd38,0 0 12px #ff542b;box-shadow:inset 0 0 13px #b52b22,inset 0 -2px 0 #ffcb49}}
-@media(prefers-reduced-motion:reduce){.tns-network-bar .tns-network-inner>a.tns-weather-watch,.tns-weather-watch-labels>span{animation:none}.tns-weather-watch-labels>span+span{opacity:0}}
+@keyframes tnsWeatherGlow{0%,100%{background:#c90000;box-shadow:inset 0 0 5px #ff7900,0 0 4px #ff3900;text-shadow:0 1px 2px #740000}50%{background:#ff1600;box-shadow:inset 0 0 9px #ff9d00,0 0 10px #ff5200;text-shadow:0 0 5px #ffff00,0 1px 2px #740000}}
+@media(prefers-reduced-motion:reduce){.tns-network-bar .tns-network-inner>a.tns-weather-watch,.tns-network-bar .tns-network-inner>a.tns-weather-watch .tns-weather-watch-labels>span{animation:none;opacity:1}.tns-network-bar .tns-network-inner>a.tns-weather-watch .tns-weather-watch-labels>span+span{opacity:0}}
 </style>
 <div aria-label="Texas News Studio network properties" class="tns-network-bar"><div class="tns-network-inner">
 
