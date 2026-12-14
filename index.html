@@ -804,9 +804,18 @@ nav[aria-label="Main navigation"] .tns-nav-support>.tns-submenu a{white-space:no
 .tns-network-bar .tns-network-inner>a{flex:0 0 auto}
 @media(max-width:1100px){.tns-network-bar .tns-network-inner{justify-content:flex-start}}
 </style>
+<style id="tns-weather-watch-animation">
+.tns-network-bar .tns-network-inner>a.tns-weather-watch{color:#ffe078!important;background:rgba(190,35,15,.19)!important;animation:tnsWeatherGlow 2s ease-in-out infinite}
+.tns-weather-watch-labels{display:inline-grid;vertical-align:middle;text-align:center;white-space:nowrap}
+.tns-weather-watch-labels>span{grid-area:1/1;animation:tnsWeatherLabel 6s linear infinite}
+.tns-weather-watch-labels>span+span{animation-delay:-3s}
+@keyframes tnsWeatherLabel{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+@keyframes tnsWeatherGlow{0%,100%{text-shadow:0 0 3px #ffb52d;box-shadow:inset 0 -2px 0 #d84b20}50%{text-shadow:0 0 7px #ffbd38,0 0 12px #ff542b;box-shadow:inset 0 0 13px #b52b22,inset 0 -2px 0 #ffcb49}}
+@media(prefers-reduced-motion:reduce){.tns-network-bar .tns-network-inner>a.tns-weather-watch,.tns-weather-watch-labels>span{animation:none}.tns-weather-watch-labels>span+span{opacity:0}}
+</style>
 <div aria-label="Texas News Studio network properties" class="tns-network-bar"><div class="tns-network-inner">
 
-<a href="https://www.twitch.tv/rapidreportlive" rel="noopener noreferrer" target="_blank">TNS WEATHER ↗</a>
+<a class="tns-weather-watch" href="https://www.twitch.tv/rapidreportlive" rel="noopener noreferrer" target="_blank" aria-label="TNS Weather — watch on Twitch"><span aria-hidden="true" class="tns-weather-watch-labels"><span>TNS WEATHER ↗</span><span>WATCH NOW ↗</span></span></a>
 <a href="https://highlandlakeslive.com/" rel="noopener noreferrer" target="_blank">HIGHLAND LAKES LIVE ↗</a>
 <a href="https://horseshoebaynow.com/" rel="noopener noreferrer" target="_blank">HORSESHOE BAY NOW ↗</a>
 <a class="tns-network-advertise" href="advertise.html">ADVERTISE</a><a href="https://rumble.com/user/TexasNewsStudio" rel="noopener noreferrer" target="_blank">RUMBLE SUBSCRIPTION</a>
